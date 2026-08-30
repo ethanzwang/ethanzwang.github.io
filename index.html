@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ethan Wang — Software Developer</title>
+<meta name="description" content="Ethan Wang — Software Developer building HIPAA-compliant research data infrastructure. Portfolio, experience, and projects.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="site-header">
+  <nav class="nav container">
+    <a href="#top" class="brand">EW<span class="brand-dot">.</span></a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#project">Featured Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme" title="Toggle color theme">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <p class="eyebrow reveal">Software Developer · Research Data Systems</p>
+      <h1 class="reveal">Hi, I'm Ethan Wang.<br>I build reliable data systems for research that matters.</h1>
+      <p class="hero-lede reveal">
+        I design and build database platforms and tooling that turn messy, high-stakes data — clinical,
+        research, operational — into something people can actually trust and query. Currently building
+        research data infrastructure for neurosurgery at UT Health Science Center.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#project" class="btn btn-primary">See featured work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+      <div class="hero-links reveal">
+        <a href="https://github.com/ethanzwang" target="_blank" rel="noopener">GitHub</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/etzwang/" target="_blank" rel="noopener">LinkedIn</a>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:etp0813@gmail.com">Email</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="section-kicker reveal">About</p>
+      <h2 class="section-title reveal">Human-Computer Interaction meets Data Engineering.</h2>
+      <div class="about-grid">
+        <p class="about-text reveal">
+          I'm a software developer based in the Houston, TX area, currently working at the
+          <strong>Texas Institute for Restorative Neurotechnologies</strong> (UT Health Science Center),
+          where I design and maintain the database systems behind neurosurgery research — spanning epilepsy,
+          tumor resection, and neuroimaging studies. I studied Human-Computer Interaction and Data Science at
+          the University of Washington Information School, which shapes how I approach engineering: systems
+          should be technically sound <em>and</em> legible to the humans who depend on them — researchers,
+          clinicians, and the teammates who inherit the code after me.
+        </p>
+        <p class="about-text reveal">
+          My work centers on relational database design, data migration from fragmented sources, role-based
+          access control, and building the documentation and schema diagrams that keep interdisciplinary
+          teams aligned. I care about compliance-aware engineering (HIPAA, audit logging, least-privilege
+          access) and about making sure large, messy datasets become something people can actually query
+          with confidence.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <p class="section-kicker reveal">Experience</p>
+      <h2 class="section-title reveal">Where I've worked.</h2>
+
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-head">
+              <div>
+                <h3>Software Developer</h3>
+                <p class="timeline-org">Texas Institute for Restorative Neurotechnologies · The University of Texas Health Science Center</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date">Aug 2024 — Present</span>
+                <span class="timeline-loc">Houston, TX</span>
+              </div>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Design and maintain a centralized database system integrating multimodal neuroimaging and clinical data, supporting neurosurgery research in epilepsy and tumor resection.</li>
+              <li>Restructured fragmented, high-dimensional datasets spanning decades of clinical and research history, reducing data-wrangling burden for research teams and clinicians.</li>
+              <li>Author schema diagrams and technical documentation that bridge communication between researchers, clinicians, and developers.</li>
+              <li>Build and test scalable database solutions supporting functional and structural neuroimaging studies focused on memory, language, and surgical planning.</li>
+              <li>Partner weekly with neuroinformatics developers on database architecture, aligning technical solutions with evolving research objectives.</li>
+            </ul>
+            <a class="timeline-link" href="#project">Read more about this work — CranialToMe ↓</a>
+          </div>
+        </li>
+
+        <li class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-head">
+              <div>
+                <h3>Export Coordinator Intern, Data Analyst</h3>
+                <p class="timeline-org">CP Logistics</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date">Aug 2019 — Aug 2023</span>
+                <span class="timeline-loc">Houston, TX</span>
+              </div>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Built and maintained automated data-reporting pipelines analyzing shipment and inventory data to improve operational reliability.</li>
+              <li>Identified patterns and anomalies across large datasets, delivering actionable insights to cross-functional teams.</li>
+              <li>Partnered with stakeholders to optimize data processes while ensuring compliance with export regulations.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-head">
+              <div>
+                <h3>Digital Marketing &amp; SEO Intern</h3>
+                <p class="timeline-org">Seattle Love Broker</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date">Feb 2023 — Apr 2023</span>
+                <span class="timeline-loc">Seattle, WA</span>
+              </div>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Optimized the site front-end with React and WordPress, increasing website traffic 40% and leads 25%.</li>
+              <li>Ran A/B tests and analyzed campaign data to inform SEO strategy and improve search rankings.</li>
+              <li>Collaborated with vendors and internal teams to implement digital marketing initiatives.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-head">
+              <div>
+                <h3>Student Caller</h3>
+                <p class="timeline-org">Ruffalo Noel Levitz</p>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date">Mar 2021 — May 2021</span>
+                <span class="timeline-loc">Seattle, WA</span>
+              </div>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Conducted personalized donor outreach via CRM systems, generating over $50,000 in contributions for the University of Washington.</li>
+              <li>Maintained accurate donor records and completed training to sharpen communication and negotiation skills.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECT: CranialToMe -->
+  <section class="section" id="project">
+    <div class="container">
+      <p class="section-kicker reveal">Featured Work</p>
+      <h2 class="section-title reveal">CranialToMe</h2>
+      <p class="section-sub reveal">A centralized, HIPAA-aware data platform for neurosurgery research.</p>
+
+      <div class="project-card reveal">
+        <div class="project-card-top">
+          <div>
+            <h3>Clinical &amp; Research Patient Database Platform</h3>
+            <p class="project-role">My role: primary developer — architecture, schema design, access control, and data migration</p>
+          </div>
+          <span class="badge badge-private">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            Private repository — protected research &amp; clinical data
+          </span>
+        </div>
+
+        <p class="project-text">
+          CranialToMe consolidates patient data for a neurosurgery research department — previously scattered
+          across years of independently maintained Excel spreadsheets covering epilepsy, SEEG
+          (stereoelectroencephalography), tumor outcomes, and related studies — into a single, authoritative
+          Rails/PostgreSQL platform. It replaces duplicate patient records and inconsistent identifiers with
+          one source of truth, while enforcing the access controls and audit trail that HIPAA-adjacent
+          research data demands.
+        </p>
+
+        <div class="project-grid">
+          <div>
+            <h4>What I built</h4>
+            <ul class="project-list">
+              <li>Relational schema unifying clinical &amp; research domains (epilepsy, SEEG, tumor outcomes, patient research) under one authoritative patient registry.</li>
+              <li>Role-based access control (Admin / Clinician / Researcher / Limited) with session timeouts and audit logging to meet HIPAA technical safeguards.</li>
+              <li>An import pipeline (Rails + Python/Pandas) that validates and de-duplicates legacy Excel/CSV data on the way in.</li>
+              <li>A cross-domain query builder that lets researchers filter, join, and export de-identified datasets without ever touching raw records directly.</li>
+              <li>Schema diagrams and technical documentation used to keep researchers, clinicians, and engineers aligned on a shared data model.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Why it's structured this way</h4>
+            <p class="project-text-sm">
+              Every design decision traces back to two constraints: the data is sensitive, and the people
+              using it aren't engineers. Access control and audit logging exist because the data is
+              HIPAA-adjacent. The query builder and export tooling exist so a researcher can self-serve a
+              de-identified dataset without filing a ticket. The schema diagrams exist because the people who
+              need to trust the data model aren't the ones reading the migrations.
+            </p>
+          </div>
+        </div>
+
+        <div class="stack-row">
+          <span class="stack-pill">Ruby on Rails</span>
+          <span class="stack-pill">PostgreSQL</span>
+          <span class="stack-pill">Python · Pandas</span>
+          <span class="stack-pill">Devise</span>
+          <span class="stack-pill">Pundit (RBAC)</span>
+          <span class="stack-pill">Turbo / Stimulus</span>
+          <span class="stack-pill">HIPAA-aligned infra</span>
+        </div>
+
+        <!-- Architecture reference diagram — conceptual only, no real data/schema/records -->
+        <figure class="diagram">
+          <figcaption class="diagram-caption">System architecture (conceptual reference — no patient data, records, or schema details shown)</figcaption>
+          <div class="diagram-flow">
+            <div class="diagram-node">
+              <span class="diagram-node-title">Legacy Sources</span>
+              <span class="diagram-node-sub">Fragmented Excel / CSV files</span>
+            </div>
+            <div class="diagram-arrow" aria-hidden="true">→</div>
+            <div class="diagram-node">
+              <span class="diagram-node-title">Import &amp; Validation</span>
+              <span class="diagram-node-sub">Rails + Pandas · de-dupe · integrity checks</span>
+            </div>
+            <div class="diagram-arrow" aria-hidden="true">→</div>
+            <div class="diagram-node diagram-node-accent">
+              <span class="diagram-node-title">PostgreSQL</span>
+              <span class="diagram-node-sub">Unified patient registry &amp; domain schemas</span>
+            </div>
+            <div class="diagram-arrow" aria-hidden="true">→</div>
+            <div class="diagram-node">
+              <span class="diagram-node-title">RBAC &amp; Audit Layer</span>
+              <span class="diagram-node-sub">Devise + Pundit · session controls · logging</span>
+            </div>
+            <div class="diagram-arrow" aria-hidden="true">→</div>
+            <div class="diagram-node">
+              <span class="diagram-node-title">Dashboard &amp; Query Builder</span>
+              <span class="diagram-node-sub">De-identified CSV / Excel export</span>
+            </div>
+          </div>
+        </figure>
+
+        <p class="project-note">
+          Because CranialToMe manages protected clinical and research data, its source code and all data are
+          private and not publicly linked. Everything above is a description of the system's purpose and
+          architecture — no patient data, database contents, or internal source has been reproduced.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <p class="section-kicker reveal">Skills</p>
+      <h2 class="section-title reveal">Tools I reach for.</h2>
+
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <h3>Languages</h3>
+          <div class="pill-row">
+            <span class="pill">Ruby</span><span class="pill">Python</span><span class="pill">Java</span>
+            <span class="pill">R</span><span class="pill">SQL</span><span class="pill">JavaScript</span>
+            <span class="pill">HTML/CSS</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Tools &amp; Frameworks</h3>
+          <div class="pill-row">
+            <span class="pill">Ruby on Rails</span><span class="pill">Devise</span><span class="pill">Pundit</span>
+            <span class="pill">Turbo</span><span class="pill">Stimulus</span><span class="pill">Pandas</span>
+            <span class="pill">Flask</span><span class="pill">Git</span><span class="pill">ERB Templates</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Concepts</h3>
+          <div class="pill-row">
+            <span class="pill">RESTful APIs</span><span class="pill">Role-Based Access Control</span>
+            <span class="pill">Database Schema Design</span><span class="pill">Relational Database Architecture</span>
+            <span class="pill">Data Modeling</span><span class="pill">Query Optimization</span>
+            <span class="pill">Agile Methodologies</span><span class="pill">Data Migration</span>
+            <span class="pill">Data Validation</span><span class="pill">Audit Logging</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>Systems &amp; Compliance</h3>
+          <div class="pill-row">
+            <span class="pill">macOS</span><span class="pill">Windows</span><span class="pill">PostgreSQL</span>
+            <span class="pill">SQLite3</span><span class="pill">HIPAA Compliance</span>
+            <span class="pill">Data Encryption</span><span class="pill">Multi-Factor Authentication</span>
+            <span class="pill">System Documentation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="container">
+      <p class="section-kicker reveal">Education</p>
+      <h2 class="section-title reveal">Where I trained.</h2>
+
+      <div class="edu-card reveal">
+        <div class="edu-head">
+          <div>
+            <h3>University of Washington — Information School</h3>
+            <p class="edu-sub">Concentration in Human-Computer Interaction &amp; Data Science</p>
+          </div>
+          <div class="timeline-meta">
+            <span class="timeline-date">Sep 2020 — Jun 2024</span>
+            <span class="timeline-loc">Seattle, WA</span>
+          </div>
+        </div>
+        <p class="project-text-sm">
+          Dean's List: Winter 2021, Winter 2022, Spring 2022, Fall 2022, Winter 2023.
+        </p>
+        <p class="project-text-sm">
+          Relevant coursework: Foundational Skills for Data Science, Data Programming, Information Architecture,
+          Design Systems for Digital Experiences, Information Assurance &amp; Cybersecurity, Social Networking.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-contact" id="contact">
+    <div class="container contact-inner">
+      <p class="section-kicker reveal">Contact</p>
+      <h2 class="section-title reveal">Let's talk.</h2>
+      <p class="section-sub reveal">
+        Open to conversations about research data infrastructure, backend engineering, and HCI-informed
+        software. Reach out any time.
+      </p>
+      <div class="contact-actions reveal">
+        <a class="btn btn-primary" href="mailto:etp0813@gmail.com">etp0813@gmail.com</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/etzwang/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/ethanzwang" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> Ethan Wang</span>
+    <span>Built with plain HTML, CSS &amp; JS — hosted on GitHub Pages</span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
